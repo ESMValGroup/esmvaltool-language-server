@@ -68,7 +68,7 @@
   },
   "dependencies": {
     "@vscode/python-extension": "1.0.6",
-    "vscode-languageclient": "11.0.0"
+    "vscode-languageclient": "11.0.1"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
@@ -82,6 +82,6 @@
     "eslint": "10.15.0",
     "prettier": "3.10.1",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.73.0"
+    "typescript-eslint": "8.74.0"
   }
 }
